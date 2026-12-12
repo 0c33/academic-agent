@@ -1,0 +1,21 @@
+.env
+.sa/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+evals/out/
+.claude/launch.json
+
+# Personal vault data: never publish (SA_ROOT may point at this folder)
+/Data.md
+/MEMORY.MD
+/Courses/
+/Flashcards/
+/Quizzes/
+/Plans/
+/Academic/
+/Projects/
+# old prototype with a hardcoded LAN address and home path
+legacy/
+.claude/

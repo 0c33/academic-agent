@@ -1,0 +1,25 @@
+{"id": "ai-01", "lang": "en", "q": "What is a heuristic function in informed search?", "chapter": "Informed Search", "pages": [2], "keys": [["estimat"], ["goal"]]}
+{"id": "ai-02", "lang": "en", "q": "Which evaluation function does greedy best-first search use?", "chapter": "Informed Search", "pages": [3], "keys": [["h(n)"]]}
+{"id": "ai-03", "lang": "en", "q": "Is greedy best-first search optimal?", "chapter": "Informed Search", "pages": [3], "keys": [["not optimal", "isn't optimal", "is not optimal", "non-optimal", "not guaranteed"]]}
+{"id": "ai-04", "lang": "en", "q": "What is the evaluation function of A* search?", "chapter": "Informed Search", "pages": [4], "keys": [["g(n)"], ["h(n)"]]}
+{"id": "ai-05", "lang": "en", "q": "Under what condition is A* tree search optimal?", "chapter": "Informed Search", "pages": [4, 5], "keys": [["admissible"]]}
+{"id": "ai-06", "lang": "en", "q": "Define an admissible heuristic.", "chapter": "Informed Search", "pages": [5], "keys": [["overestimat", "over-estimat"]]}
+{"id": "ai-07", "lang": "en", "q": "What condition must a consistent heuristic satisfy?", "chapter": "Informed Search", "pages": [6], "keys": [["h(n')", "h(n′)", "h(n’)"]]}
+{"id": "ai-08", "lang": "en", "q": "For the 8-puzzle, which heuristic dominates the other and why does it matter?", "chapter": "Informed Search", "pages": [7], "keys": [["h2", "manhattan"], ["fewer nodes", "fewer node", "expands fewer", "less nodes", "fewer"]]}
+{"id": "ai-09", "lang": "ar", "q": "ما المقصود بالدالة الاستدلالية المقبولة (admissible heuristic)؟", "chapter": "Informed Search", "pages": [5], "keys": [["يبالغ", "يتجاوز", "يزيد", "أكبر من", "overestimat", "≤", "<=", "h*(n)"]]}
+{"id": "ds-01", "lang": "en", "q": "How is the balance factor of a node in an AVL tree defined?", "chapter": "AVL", "pages": [2], "keys": [["height"], ["left"], ["right"]]}
+{"id": "ds-02", "lang": "en", "q": "Which balance factor values are allowed in an AVL tree?", "chapter": "AVL", "pages": [2], "keys": [["-1", "−1"], ["0"], ["+1", " 1"]]}
+{"id": "ds-03", "lang": "en", "q": "How do you fix the Left-Right case in an AVL tree?", "chapter": "AVL", "pages": [3], "keys": [["left rotation", "rotate left", "left-rotat", "left rotate"], ["right rotation", "rotate right", "right-rotat", "right rotate"]]}
+{"id": "ds-04", "lang": "en", "q": "How many rotations can one AVL insertion need at most?", "chapter": "AVL", "pages": [4], "keys": [["one", "1 ", "single", "at most 1"]]}
+{"id": "ds-05", "lang": "en", "q": "What is the time complexity of search in an AVL tree with n nodes?", "chapter": "AVL", "pages": [5], "keys": [["log n", "log(n)", "logn", "log₂ n", "log2 n"]]}
+{"id": "ds-06", "lang": "ar", "q": "ما هو التعقيد الزمني للإدراج في شجرة AVL؟", "chapter": "AVL", "pages": [4, 5], "keys": [["log"]]}
+{"id": "net-01", "lang": "en", "q": "How big is the UDP header and which fields does it have?", "chapter": "Transport", "pages": [2], "keys": [["8 bytes", "8-byte", "8 byte", "eight bytes"]]}
+{"id": "net-02", "lang": "en", "q": "Give examples of applications that use UDP and say why.", "chapter": "Transport", "pages": [2], "keys": [["dns", "stream", "game"], ["delay", "latency", "speed", "fast"]]}
+{"id": "net-03", "lang": "en", "q": "What are the steps of the TCP three-way handshake?", "chapter": "Transport", "pages": [4], "keys": [["syn-ack", "syn/ack", "syn ack", "synack"], ["ack"]]}
+{"id": "net-04", "lang": "en", "q": "What is the purpose of the receive window in TCP flow control?", "chapter": "Transport", "pages": [5], "keys": [["overflow", "overwhelm", "buffer"]]}
+{"id": "net-05", "lang": "en", "q": "How does the congestion window grow during slow start?", "chapter": "Transport", "pages": [6], "keys": [["doubl", "exponential", "×2", "x2"]]}
+{"id": "net-06", "lang": "en", "q": "What does AIMD mean in TCP congestion control?", "chapter": "Transport", "pages": [6], "keys": [["additive"], ["multiplicative"]]}
+{"id": "net-07", "lang": "ar", "q": "ما هي خطوات المصافحة الثلاثية في بروتوكول TCP؟", "chapter": "Transport", "pages": [4], "keys": [["syn"], ["ack"]]}
+{"id": "oom-01", "lang": "en", "q": "Explain how backpropagation trains a neural network.", "out_of_material": true}
+{"id": "oom-02", "lang": "en", "q": "What is a B+ tree and how does it differ from a B-tree?", "out_of_material": true}
+{"id": "oom-03", "lang": "en", "q": "Explain how the OSPF routing protocol computes routes.", "out_of_material": true}

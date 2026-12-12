@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#4F7A6E"
+backgroundColor = "#F6F4EF"
+secondaryBackgroundColor = "#EEF2EC"
+textColor = "#2D3A3A"
+font = "Nunito:https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap"
+baseRadius = "1rem"
+baseFontSize = 18
+borderColor = "#E6E1D6"
+
+[theme.sidebar]
+backgroundColor = "#EEF3EE"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

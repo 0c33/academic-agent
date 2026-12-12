@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6E9C8F"/><stop offset="1" stop-color="#4F7A6E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#g)"/>
+  <path d="M32 17 L53 26.5 L32 36 L11 26.5 Z" fill="#FBF3E4"/>
+  <path d="M19.5 31 V39.5 C19.5 45 44.5 45 44.5 39.5 V31 L32 36.8 Z" fill="#FBF3E4" opacity=".92"/>
+  <rect x="49" y="26.5" width="2.4" height="13" rx="1.2" fill="#F2C6A0"/>
+  <circle cx="50.2" cy="41.5" r="3" fill="#F2C6A0"/>
+  <text x="76" y="31" font-family="Nunito, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#2D3A3A">Academic Agent</text>
+  <text x="76" y="51" font-family="Nunito, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#7A8783">study calmly, one step at a time</text>
+</svg>
